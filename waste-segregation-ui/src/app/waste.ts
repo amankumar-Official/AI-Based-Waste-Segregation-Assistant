@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { environment } from '../environments/environment';
 
 export interface ClassifyResponse {
   category: string;
@@ -11,7 +12,7 @@ export interface ClassifyResponse {
 
 @Injectable({ providedIn: 'root' })
 export class WasteService {
-  private baseUrl = 'https://waste-segregation-backend-amd64.onrender.com/api/waste';
+  private baseUrl = environment.apiUrl;
 
   constructor(private http: HttpClient) {}
 
