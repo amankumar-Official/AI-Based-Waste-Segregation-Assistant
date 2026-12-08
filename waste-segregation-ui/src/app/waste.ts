@@ -11,7 +11,7 @@ export interface ClassifyResponse {
 
 @Injectable({ providedIn: 'root' })
 export class WasteService {
-  private baseUrl = 'http://localhost:8080/api/waste';
+  private baseUrl = 'https://waste-segregation-backend-amd64.onrender.com/api/waste';
 
   constructor(private http: HttpClient) {}
 
