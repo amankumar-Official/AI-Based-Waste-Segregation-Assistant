@@ -6,22 +6,38 @@
   </div>
 
   <div class="image-preview" *ngIf="imageBase64">
-    <img [src]="imageBase64" alt="Uploaded Image Preview" />
-    <button type="button" class="remove-btn" (click)="imageBase64 = null">✕</button>
+    <div class="preview-box">
+      <img [src]="imageBase64" alt="Uploaded Image Preview" />
+      <button type="button" class="remove-btn" (click)="imageBase64 = null" aria-label="Remove image">✕</button>
+    </div>
   </div>
 
   <form (ngSubmit)="onSubmit()" class="search-form">
     <div class="input-wrapper">
-      <input type="text" [(ngModel)]="item" name="item" placeholder="e.g. broken charger cable, banana peel..."
-        autocomplete="off" maxlength="100" />
-      <label class="file-upload-btn">
-        📷
-        <input type="file" (change)="onFileSelected($event)" accept="image/*" />
-      </label>
-      <button type="submit" [disabled]="loading || (!item.trim() && !imageBase64)" [class.loading]="loading">
-        <span *ngIf="!loading">Classify</span>
-        <span *ngIf="loading" class="spinner"></span>
-      </button>
+      <input
+        type="text"
+        [(ngModel)]="item"
+        name="item"
+        placeholder="e.g. broken charger cable, banana peel..."
+        autocomplete="off"
+        maxlength="100"
+        aria-label="Waste item description"
+      />
+      <div class="action-buttons">
+        <label class="file-upload-btn" aria-label="Upload waste image" title="Upload image">
+          📷
+          <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+        </label>
+        <button
+          type="submit"
+          class="submit-btn"
+          [disabled]="loading || (!item.trim() && !imageBase64)"
+          [class.loading]="loading"
+        >
+          <span *ngIf="!loading">Classify</span>
+          <span *ngIf="loading" class="spinner"></span>
+        </button>
+      </div>
     </div>
   </form>
 
@@ -64,5 +80,4 @@
       </div>
     </div>
   </div>
-
 </div>
