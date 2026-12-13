@@ -22,7 +22,7 @@ WORKDIR /app
 # Copy the generated JAR from the build stage
 COPY --from=build /app/target/*.jar app.jar
 
-# Expose Spring Boot's default port
+
 EXPOSE 8080
 
 # Run the application
