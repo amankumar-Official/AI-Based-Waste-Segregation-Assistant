@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/waste")
-
+@CrossOrigin(origins = "https://waste-segregation-assistance.vercel.app/")
 public class WasteController {
 
     private final WasteAiService aiService;
