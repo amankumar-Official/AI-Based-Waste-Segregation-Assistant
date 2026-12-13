@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/waste")
-@CrossOrigin(origins = "http://localhost:4200")
+
 public class WasteController {
 
     private final WasteAiService aiService;

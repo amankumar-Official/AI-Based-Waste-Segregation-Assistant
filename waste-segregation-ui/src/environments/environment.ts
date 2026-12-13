@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://waste-segregation-backend-typg.onrender.com/api/waste',
+  apiUrl: 'https://waste-segregation-backend-vj7l.onrender.com/api/waste',
 
 };
-// jdbdjkbv
+
