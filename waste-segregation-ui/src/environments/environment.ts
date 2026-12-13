@@ -3,3 +3,4 @@ export const environment = {
   apiUrl: 'https://waste-segregation-backend-typg.onrender.com/api/waste',
 
 };
+// jdbdjkbv
